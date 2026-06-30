@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TopScore — Play. Win. Repeat.</title>
+  <meta name="description" content="5 free browser games. Track your scores. Beat your best." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">🏆</span>
+      Top<span class="logo-score">Score</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="games.html">Games</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="games.html" class="nav-cta">Play Now →</a>
+    </div>
+    <button class="nav-mobile-toggle" id="mobileToggle">☰</button>
+  </nav>
+
+  <div id="mobile-menu" class="mobile-menu hidden">
+    <a href="index.html" class="active">Home</a>
+    <a href="games.html">Games</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <main id="app">
+
+    <!-- HERO -->
+    <section class="hero">
+      
+      <div class="hero-badge">🎮 Browser Arcade · Free Forever</div>
+      <h1 class="hero-title">
+        Play. Win.<br><span class="hl">Top the Score.</span>
+      </h1>
+      <p class="hero-tagline">5 hand-crafted mini-games right in your browser. No downloads, no sign-ups — just pure fun and personal bests.</p>
+      <div class="hero-cta">
+        <a href="games.html" class="btn btn-primary btn-lg">▶ Start Playing</a>
+        <a href="about.html" class="btn btn-secondary btn-lg">About the Creator</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><span class="h-val">5</span><span class="h-label">Games</span></div>
+        <div class="hero-stat"><span class="h-val">0</span><span class="h-label">Cost</span></div>
+        <div class="hero-stat"><span class="h-val">∞</span><span class="h-label">Replays</span></div>
+        <div class="hero-stat"><span class="h-val">🏆</span><span class="h-label">Your Score</span></div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section" style="background:white;border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+      <div class="container">
+        <p class="section-label">Why TopScore</p>
+        <h2 class="section-title">Built for <span>Gamers</span></h2>
+        <p class="section-sub">No fluff. No ads interrupting gameplay. Just clean, fast, browser-native games with score tracking.</p>
+        <div class="features-grid">
+          <div class="feature-card">
+            <span class="feature-icon">🏆</span>
+            <div class="feature-title">Track Your Best</div>
+            <div class="feature-desc">Every game saves your personal best score locally. Come back and beat yourself.</div>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon">⚡</span>
+            <div class="feature-title">Instant Play</div>
+            <div class="feature-desc">No loading screens. No sign-ups. Open the page and start playing in seconds.</div>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon">🎮</span>
+            <div class="feature-title">5 Unique Games</div>
+            <div class="feature-desc">From tile puzzles to trivia blitzes — every game tests a different skill.</div>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon">📱</span>
+            <div class="feature-title">Works Everywhere</div>
+            <div class="feature-desc">Fully responsive on desktop, tablet, and mobile. Play anywhere, anytime.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAME PREVIEW STRIP -->
+    <section class="section">
+      <div class="container">
+        <p class="section-label">Quick Play</p>
+        <h2 class="section-title">Jump into a <span>Game</span></h2>
+        <p class="section-sub" style="margin-bottom:2rem">Pick any game below and start instantly.</p>
+        <div class="game-strip">
+          <a class="strip-card" href="games.html#game/tiles"><span class="strip-icon">🟧</span><span class="strip-name">Tile Merge</span></a>
+          <a class="strip-card" href="games.html#game/simon"><span class="strip-icon">🎨</span><span class="strip-name">Color Chain</span></a>
+          <a class="strip-card" href="games.html#game/typer"><span class="strip-icon">⚡</span><span class="strip-name">Speed Typer</span></a>
+          <a class="strip-card" href="games.html#game/quiz"><span class="strip-icon">🧠</span><span class="strip-name">Quiz Blitz</span></a>
+          <a class="strip-card" href="games.html#game/mines"><span class="strip-icon">💣</span><span class="strip-name">Minesweeper</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-section">
+          <div class="cta-title">Ready, Player One? 🎮</div>
+          <div class="cta-sub">All 5 games. Zero cost. Set your first score today.</div>
+          <div class="cta-btns">
+            <a href="games.html" class="btn btn-white btn-lg">Browse All Games</a>
+            <a href="about.html" class="btn btn-outline-white btn-lg">Meet the Creator</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>🏆 <strong>TopScore</strong> &mdash; Play. Win. Repeat. &nbsp;|&nbsp; Built with ♥ and pure HTML/CSS/JS</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

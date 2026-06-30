@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — TopScore</title>
+  <meta name="description" content="Get in touch with the TopScore team. Questions, feedback, game suggestions — all welcome." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">🏆</span>
+      Top<span class="logo-score">Score</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="games.html">Games</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="games.html" class="nav-cta">Play Now →</a>
+    </div>
+    <button class="nav-mobile-toggle" id="mobileToggle">☰</button>
+  </nav>
+
+  <div id="mobile-menu" class="mobile-menu hidden">
+    <a href="index.html">Home</a>
+    <a href="games.html">Games</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="active">Contact</a>
+  </div>
+
+  <main id="app">
+
+    <!-- CONTACT HEADER -->
+    <section class="section">
+      <div class="container fade-in">
+        <p class="section-label">Get in Touch</p>
+        <h1 class="section-title" style="margin-bottom:0.6rem">Say <span>Hello</span> 👋</h1>
+        <p class="section-sub" style="margin-bottom:3rem">Have a game suggestion? Found a bug? Just want to share your high score? Send a message — every submission is read personally.</p>
+
+        <div class="contact-grid">
+
+          <!-- LEFT: INFO CARDS -->
+          <div class="contact-info">
+            <div class="contact-info-card">
+              <div class="info-icon">🎮</div>
+              <div>
+                <div class="info-label">Game Suggestions</div>
+                <div class="info-value">Have an idea for a new TopScore game? Drop it in the form — seriously, player ideas drive the roadmap.</div>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="info-icon">🐛</div>
+              <div>
+                <div class="info-label">Bug Reports</div>
+                <div class="info-value">Found something broken? Let me know which game, what happened, and what browser you're on. It helps a ton.</div>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="info-icon">🏆</div>
+              <div>
+                <div class="info-label">High Score Brags</div>
+                <div class="info-value">Set a wild record? I genuinely want to hear about it. Show off your best runs here — no shame in flexing!</div>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="info-icon">💬</div>
+              <div>
+                <div class="info-label">General Chat</div>
+                <div class="info-value">Feedback, compliments, critiques, wild game theories — all good. This project is a labor of love and every voice matters.</div>
+              </div>
+            </div>
+            <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem;font-size:0.82rem;color:var(--text-muted);line-height:1.7">
+              💡 <strong style="color:var(--text)">Pro tip:</strong> While you wait for a reply, try the AI chat widget (Scout 🤖) in the bottom-right corner — it can answer most game questions instantly!
+            </div>
+          </div>
+
+          <!-- RIGHT: FORM -->
+          <div class="contact-form-card" id="formCard">
+            <h2 style="font-weight:700;font-size:1.1rem;color:var(--text);margin-bottom:1.5rem">Send a Message</h2>
+            <form id="contactForm" onsubmit="submitForm(event)">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">First Name</label>
+                  <input type="text" id="fname" name="fname" placeholder="Alex" required />
+                </div>
+                <div class="form-group">
+                  <label for="lname">Last Name</label>
+                  <input type="text" id="lname" name="lname" placeholder="Johnson" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="alex@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                  <option value="">Choose a topic…</option>
+                  <option value="suggestion">🎮 Game Suggestion</option>
+                  <option value="bug">🐛 Bug Report</option>
+                  <option value="score">🏆 High Score Brag</option>
+                  <option value="feedback">💬 General Feedback</option>
+                  <option value="other">✉️ Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="fav">Favourite TopScore Game</label>
+                <select id="fav" name="fav">
+                  <option value="">Pick a game…</option>
+                  <option value="tiles">🟧 Tile Merge (2048)</option>
+                  <option value="simon">🎨 Color Chain (Simon Says)</option>
+                  <option value="typer">⚡ Speed Typer</option>
+                  <option value="quiz">🧠 Quiz Blitz</option>
+                  <option value="mines">💣 Minesweeper</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Tell me what's on your mind…" required style="min-height:130px"></textarea>
+              </div>
+              <div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap">
+                <button type="submit" class="btn btn-primary" style="flex:1;min-width:160px">Send Message ✉️</button>
+                <button type="reset" class="btn btn-ghost btn-sm" onclick="resetForm()">Clear</button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section-sm" style="background:white;border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+      <div class="container fade-in">
+        <p class="section-label">Quick Answers</p>
+        <h2 class="section-title" style="margin-bottom:2rem">Common <span>Questions</span></h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.25rem">
+          <div class="card">
+            <div style="font-weight:700;font-size:0.92rem;margin-bottom:0.4rem">Are the games free forever?</div>
+            <div style="color:var(--text-muted);font-size:0.85rem;line-height:1.65">Yes. TopScore games are free, have no ads, and require no account. Open and play.</div>
+          </div>
+          <div class="card">
+            <div style="font-weight:700;font-size:0.92rem;margin-bottom:0.4rem">Where are my scores saved?</div>
+            <div style="color:var(--text-muted);font-size:0.85rem;line-height:1.65">Your best scores are saved in your browser's localStorage. They persist across sessions but are device-specific.</div>
+          </div>
+          <div class="card">
+            <div style="font-weight:700;font-size:0.92rem;margin-bottom:0.4rem">Do games work offline?</div>
+            <div style="color:var(--text-muted);font-size:0.85rem;line-height:1.65">Yes! Once the page loads, all 5 games run entirely client-side with no server calls needed.</div>
+          </div>
+          <div class="card">
+            <div style="font-weight:700;font-size:0.92rem;margin-bottom:0.4rem">How do I report a bug?</div>
+            <div style="color:var(--text-muted);font-size:0.85rem;line-height:1.65">Use the contact form above! Select "Bug Report" and describe what happened, which game, and your browser/OS.</div>
+          </div>
+          <div class="card">
+            <div style="font-weight:700;font-size:0.92rem;margin-bottom:0.4rem">Can I suggest a game?</div>
+            <div style="color:var(--text-muted);font-size:0.85rem;line-height:1.65">Absolutely! New game ideas are always welcome. Send a message with your idea and why players would love it.</div>
+          </div>
+          <div class="card">
+            <div style="font-weight:700;font-size:0.92rem;margin-bottom:0.4rem">Is there a leaderboard?</div>
+            <div style="color:var(--text-muted);font-size:0.85sm;line-height:1.65">Not yet — scores are currently local only. A global leaderboard is on the roadmap. Brag on the contact form for now!</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>🏆 <strong>TopScore</strong> &mdash; Play. Win. Repeat. &nbsp;|&nbsp; Built with ♥ and pure HTML/CSS/JS</p>
+  </footer>
+
+  <script src="./app.js"></script>
+  <script>
+    function submitForm(e) {
+      e.preventDefault();
+      var formCard = document.getElementById('formCard');
+      formCard.innerHTML = '<div class="success-card">' +
+        '<span class="success-icon">✅</span>' +
+        '<div class="success-title">Message sent! Thank you.</div>' +
+        '<div class="success-sub">Thanks for reaching out! This is a static demo so no email was actually sent, but in a live deployment this would send your message directly. We appreciate the love ❤️</div>' +
+        '<a href="games.html" class="btn btn-primary">Go Play Games</a>' +
+      '</div>';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    function resetForm() {
+      document.getElementById('contactForm').reset();
+    }
+  </script>
+</body>
+</html>

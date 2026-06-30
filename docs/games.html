@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Games — TopScore</title>
+  <meta name="description" content="5 free browser games. Tile Merge, Color Chain, Speed Typer, Quiz Blitz, Minesweeper." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">🏆</span>
+      Top<span class="logo-score">Score</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="games.html" class="active">Games</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="games.html" class="nav-cta">Play Now →</a>
+    </div>
+    <button class="nav-mobile-toggle" id="mobileToggle">☰</button>
+  </nav>
+
+  <div id="mobile-menu" class="mobile-menu hidden">
+    <a href="index.html">Home</a>
+    <a href="games.html" class="active">Games</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <main id="app">
+    <!-- Content injected by games.js router -->
+  </main>
+
+  <footer>
+    <p>🏆 <strong>TopScore</strong> &mdash; Play. Win. Repeat. &nbsp;|&nbsp; Built with ♥ and pure HTML/CSS/JS</p>
+  </footer>
+
+  <script src="./app.js"></script>
+  <script src="./games.js"></script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — TopScore</title>
+  <meta name="description" content="The story behind TopScore and the creator who built it." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon">🏆</span>
+      Top<span class="logo-score">Score</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="games.html">Games</a>
+      <a href="about.html" class="active">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="games.html" class="nav-cta">Play Now →</a>
+    </div>
+    <button class="nav-mobile-toggle" id="mobileToggle">☰</button>
+  </nav>
+
+  <div id="mobile-menu" class="mobile-menu hidden">
+    <a href="index.html">Home</a>
+    <a href="games.html">Games</a>
+    <a href="about.html" class="active">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <main id="app">
+
+    <!-- ABOUT HERO -->
+    <section class="about-hero">
+      <div class="container fade-in">
+        <p class="section-label">About Me</p>
+        <div class="about-profile">
+          <div>
+            <div class="profile-avatar">🧑‍💻</div>
+          </div>
+          <div>
+            <h1 class="section-title" style="margin-bottom:0.5rem">Hey, I'm the<br><span>TopScore Creator</span></h1>
+            <p style="color:var(--text-muted);font-size:1rem;line-height:1.75;margin-bottom:1.25rem">
+              I'm a developer and lifelong gamer who built TopScore out of pure passion for browser-based games. 
+              I wanted a clean, fast, distraction-free arcade that anyone could open and enjoy — no installs, 
+              no accounts, no nonsense.
+            </p>
+            <p style="color:var(--text-muted);font-size:1rem;line-height:1.75;margin-bottom:1.5rem">
+              Every game in TopScore is hand-coded from scratch in plain HTML, CSS, and JavaScript. 
+              The goal is simple: give players a genuinely fun experience, track their personal bests, 
+              and keep getting better with each version.
+            </p>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+              <span class="skill-tag">HTML / CSS</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Game Design</span>
+              <span class="skill-tag">UX / UI</span>
+              <span class="skill-tag">Puzzle Logic</span>
+              <span class="skill-tag">Browser APIs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="section-sm" style="background:white;border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+      <div class="container fade-in">
+        <div class="about-stats-grid">
+          <div class="about-stat">
+            <span class="a-val">5</span>
+            <span class="a-label">Games Built</span>
+          </div>
+          <div class="about-stat">
+            <span class="a-val">0</span>
+            <span class="a-label">Frameworks Used</span>
+          </div>
+          <div class="about-stat">
+            <span class="a-val">∞</span>
+            <span class="a-label">Replays Possible</span>
+          </div>
+          <div class="about-stat">
+            <span class="a-val">100%</span>
+            <span class="a-label">Client-Side</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE GAMES BREAKDOWN -->
+    <section class="section">
+      <div class="container fade-in">
+        <p class="section-label">The Games</p>
+        <h2 class="section-title">What's in the <span>Arcade</span></h2>
+        <p class="section-sub" style="margin-bottom:2.5rem">Each game was designed to be instantly understandable but hard to master.</p>
+
+        <div style="display:flex;flex-direction:column;gap:1.25rem">
+
+          <div class="card card-lg" style="display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:center">
+            <div style="font-size:3rem;text-align:center;width:60px">🟧</div>
+            <div>
+              <div style="font-weight:700;font-size:1rem;color:var(--text);margin-bottom:0.25rem">Tile Merge <span style="font-size:0.7rem;padding:0.15rem 0.5rem;background:rgba(245,158,11,0.1);color:var(--amber-h);border-radius:99px;font-weight:700;margin-left:0.5rem">PUZZLE</span></div>
+              <div style="color:var(--text-muted);font-size:0.88rem;line-height:1.7">The classic 2048 sliding tile game. Use arrow keys to merge matching numbers on a 4×4 grid. Reach 2048 to win — then see how far past it you can go. Simple to learn, surprisingly deep.</div>
+            </div>
+          </div>
+
+          <div class="card card-lg" style="display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:center">
+            <div style="font-size:3rem;text-align:center;width:60px">🎨</div>
+            <div>
+              <div style="font-weight:700;font-size:1rem;color:var(--text);margin-bottom:0.25rem">Color Chain <span style="font-size:0.7rem;padding:0.15rem 0.5rem;background:rgba(139,92,246,0.1);color:#7c3aed;border-radius:99px;font-weight:700;margin-left:0.5rem">MEMORY</span></div>
+              <div style="color:var(--text-muted);font-size:0.88rem;line-height:1.7">A Simon Says memory game with a modern twist. Watch the sequence of flashing colored pads, then repeat it back. Each round adds one more step. How many can you hold in your head?</div>
+            </div>
+          </div>
+
+          <div class="card card-lg" style="display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:center">
+            <div style="font-size:3rem;text-align:center;width:60px">⚡</div>
+            <div>
+              <div style="font-weight:700;font-size:1rem;color:var(--text);margin-bottom:0.25rem">Speed Typer <span style="font-size:0.7rem;padding:0.15rem 0.5rem;background:rgba(59,130,246,0.1);color:#2563eb;border-radius:99px;font-weight:700;margin-left:0.5rem">SPEED</span></div>
+              <div style="color:var(--text-muted);font-size:0.88rem;line-height:1.7">Race to type a displayed passage as fast and accurately as possible. Your WPM and accuracy are tracked in real time. Comes with 5 different passages — see which one trips you up the most.</div>
+            </div>
+          </div>
+
+          <div class="card card-lg" style="display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:center">
+            <div style="font-size:3rem;text-align:center;width:60px">🧠</div>
+            <div>
+              <div style="font-weight:700;font-size:1rem;color:var(--text);margin-bottom:0.25rem">Quiz Blitz <span style="font-size:0.7rem;padding:0.15rem 0.5rem;background:rgba(16,185,129,0.1);color:#059669;border-radius:99px;font-weight:700;margin-left:0.5rem">TRIVIA</span></div>
+              <div style="color:var(--text-muted);font-size:0.88rem;line-height:1.7">Answer 10 multiple-choice questions picked from a pool of 15, with a 15-second timer per question. Categories span geography, science, history, and pop culture. Can you go perfect?</div>
+            </div>
+          </div>
+
+          <div class="card card-lg" style="display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:center">
+            <div style="font-size:3rem;text-align:center;width:60px">💣</div>
+            <div>
+              <div style="font-weight:700;font-size:1rem;color:var(--text);margin-bottom:0.25rem">Minesweeper <span style="font-size:0.7rem;padding:0.15rem 0.5rem;background:rgba(99,102,241,0.1);color:var(--primary);border-radius:99px;font-weight:700;margin-left:0.5rem">LOGIC</span></div>
+              <div style="color:var(--text-muted);font-size:0.88rem;line-height:1.7">Classic Minesweeper on a beginner-friendly 9×9 grid with 10 hidden mines. Left-click to reveal, right-click (or Flag Mode on mobile) to mark suspected mines. Beat your fastest clear time!</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY / TIMELINE -->
+    <section class="section-sm" style="background:white;border-top:1px solid var(--border)">
+      <div class="container fade-in">
+        <p class="section-label">The Story</p>
+        <h2 class="section-title" style="margin-bottom:2rem">How <span>TopScore</span> Came to Be</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">THE IDEA</div>
+              <div class="timeline-title">Frustrated by bloated game sites</div>
+              <div class="timeline-desc">After fighting through ad-walls and sign-up forms just to play a quick game, I decided to build the arcade I actually wanted — clean, instant, free.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">THE BUILD</div>
+              <div class="timeline-title">Zero frameworks. Pure HTML, CSS, and JS</div>
+              <div class="timeline-desc">Every pixel and every line of game logic is hand-written. No React, no Webpack, no build step. Open <code>index.html</code> and it just works.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">THE LAUNCH</div>
+              <div class="timeline-title">TopScore v1 — 5 games, 0 ads</div>
+              <div class="timeline-desc">Launched with Tile Merge, Color Chain, Speed Typer, Quiz Blitz, and Minesweeper. All scores saved locally. All games playable forever.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <div class="timeline-year">THE FUTURE</div>
+              <div class="timeline-title">More games, more polish</div>
+              <div class="timeline-desc">More games are in the pipeline. Have a game you'd love to see? Reach out on the Contact page — every suggestion is genuinely read.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container fade-in">
+        <div class="cta-section">
+          <div class="cta-title">Let's play something! 🎮</div>
+          <div class="cta-sub">Five games ready to go. Your high score awaits.</div>
+          <div class="cta-btns">
+            <a href="games.html" class="btn btn-white btn-lg">Go to Games</a>
+            <a href="contact.html" class="btn btn-outline-white btn-lg">Send a Message</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>🏆 <strong>TopScore</strong> &mdash; Play. Win. Repeat. &nbsp;|&nbsp; Built with ♥ and pure HTML/CSS/JS</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
